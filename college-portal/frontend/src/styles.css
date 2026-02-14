@@ -1,0 +1,140 @@
+/* Resets and base styles */
+*, *::before, *::after { box-sizing: border-box; }
+:root { --brand-color: #1f2937; --bg-color: #f8fafc; }
+
+html, body, #root { height: 100%; }
+body {
+	background: var(--bg-color);
+	color: #1f2937;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+	font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+
+/* Components (explicit CSS to avoid @apply/pseudo limitations) */
+.input {
+	width: 100%;
+	padding: 0.5rem 0.75rem;
+	border: 1px solid #d1d5db;
+	border-radius: 0.375rem;
+	background: #ffffff;
+	font-size: 0.875rem;
+	color: #1f2937;
+}
+.input:focus {
+	outline: none;
+	box-shadow: 0 0 0 3px rgba(59,130,246,0.15);
+}
+
+.btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	padding: 0.5rem 1rem;
+	border-radius: 0.375rem;
+	box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+	transition: background-color 150ms ease;
+}
+.btn-primary {
+	background-color: #2563eb; /* blue-600 */
+	color: #ffffff;
+}
+.btn-primary:hover { background-color: #1d4ed8; }
+.btn-ghost {
+	background: transparent;
+	color: #374151;
+}
+.btn-ghost:hover { color: #111827; }
+
+.card {
+	background: #ffffff;
+	padding: 1rem;
+	border-radius: 0.5rem;
+	box-shadow: 0 4px 8px rgba(15,23,42,0.06);
+}
+
+.nav-link { color: #374151; text-decoration: none; }
+.nav-link:hover { color: #2563eb; }
+
+.sr-only {
+	position: absolute !important;
+	width: 1px !important;
+	height: 1px !important;
+	padding: 0 !important;
+	margin: -1px !important;
+	overflow: hidden !important;
+	clip: rect(0, 0, 0, 0) !important;
+	white-space: nowrap !important;
+	border: 0 !important;
+}
+
+/* Resets and base styles */
+*, *::before, *::after { box-sizing: border-box; }
+:root { --brand-color: #1f2937; --bg-color: #f8fafc; }
+
+html, body, #root { height: 100%; }
+body {
+	background: var(--bg-color);
+	color: #1f2937;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+	font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+
+/* Components (explicit CSS to avoid @apply/pseudo limitations) */
+.input {
+	width: 100%;
+	padding: 0.5rem 0.75rem;
+	border: 1px solid #d1d5db;
+	border-radius: 0.375rem;
+	background: #ffffff;
+	font-size: 0.875rem;
+	color: #1f2937;
+}
+.input:focus {
+	outline: none;
+	box-shadow: 0 0 0 3px rgba(59,130,246,0.15);
+}
+
+.btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	padding: 0.5rem 1rem;
+	border-radius: 0.375rem;
+	box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+	transition: background-color 150ms ease;
+}
+.btn-primary {
+	background-color: #2563eb; /* blue-600 */
+	color: #ffffff;
+}
+.btn-primary:hover { background-color: #1d4ed8; }
+.btn-ghost {
+	background: transparent;
+	color: #374151;
+}
+.btn-ghost:hover { color: #111827; }
+
+.card {
+	background: #ffffff;
+	padding: 1rem;
+	border-radius: 0.5rem;
+	box-shadow: 0 4px 8px rgba(15,23,42,0.06);
+}
+
+.nav-link { color: #374151; text-decoration: none; }
+.nav-link:hover { color: #2563eb; }
+
+.sr-only {
+	position: absolute !important;
+	width: 1px !important;
+	height: 1px !important;
+	padding: 0 !important;
+	margin: -1px !important;
+	overflow: hidden !important;
+	clip: rect(0, 0, 0, 0) !important;
+	white-space: nowrap !important;
+	border: 0 !important;
+}
+
